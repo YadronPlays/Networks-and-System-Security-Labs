@@ -51,7 +51,7 @@ Because the attack allowed the hackers to literally gather data over time as the
 
 Secondary impacts: Confidentiality, because the attacks got unauthorised access to sensitive information
 
-### Reflection
+### Reflection of Activity 1
 
 This activity helped me look through different cases of attacks and look how each of them can be different and could be caused with various of intetns.
 I learnt that CIA Triad are interconnected and a single security attack can affect multiple areas and principles.
@@ -134,6 +134,49 @@ The SolarWinds and MOVEit attacks also show how important it is to look at the t
 
 
  ### Skills Gap Analysis
+
+
+|Skill Required / Qualification | Current Status | Evidence / Example | Development Plan |
+| :--- | :--- | :--- | :--- |
+| Computer Science degree | Developing | Currently studying BSc Computer Science | Complete degree |
+| Python | Yes | University courseworks and personal projects | Develop more advanced applications |
+| Java | Developing | Previous programming coursework | Revise Java and develop a backend project |
+| JavaScript | Yes | Web development and p5.js projects | Improve modern JavaScript skills |
+| Object-oriented programming | Yes | Class-based Python and Java programming | Study advanced design patterns |
+| Data structures and algorithms | Developing | University studying and projects | Complete regular coding challenges |
+| Git and version control | Yes | GitHub project repositories | Practise collaborative workflows with a bigger group |
+| Backend development | Developing | FastAPI and Node.js experience | Develop larger backend applications |
+| Full-stack development | Developing | Web application projects | Build and deploy a complete application |
+| Modern frameworks | Developing | FastAPI and web development experience | Learn React |
+| Software testing and debugging | Developing | University projects and security testing | Learn advanced automated unit and integration tests |
+| Databases | Developing | SQL and database coursework | Improve database design |
+| CI/CD and DevOps | No | Some practice | Learn GitHub Actions and Docker |
+| Software development lifecycle | Developing | University and personal projects | Practise structured development and deployment |
+| Secure software development | Developing | Networks and Systems Security coursework | Apply security principles to backend applications |
+| Scalable system design | Developing | UniteU application development | Study distributed systems and scalability |
+| End-to-end project development | Yes | UniteU and other software projects | Improve project documentation and deployment |
+| Problem-solving | Yes | Programming coursework and technical projects | Continue solving programming challenges |
+| Communication and teamwork | Yes | Group projects and employment experience | Improve technical communication and code reviews and improvements |
+| Adaptability and continuous learning | Yes | Learning multiple languages and technologies | Explore unfamiliar tools and frameworks |
+
+### 4 Career Development Plan
+
+My three development priorities are:
+
+Java and backend development, to get better at java, learn React and also to develop a REST API using Spring Boot
+
+Data Structures and Algorithms, practise coding challenges regularly to improve problem solving, learning different algorithms, the efficiency behind different ones and training for a technical interview
+
+DevOps and automated testing, learning Docker, GitHub Actions and automated testing to get more experience in a professional workflow.
+
+### Reflection on Activity 2
+
+Looking at different jobs and my skills let me know that if I improve more and practise, and actually be motivated to do some of my own projects, this can lead me to having the requirements to get a graduate software jobs.
+
+However, I have to improve on various aspects and there are things that I have learnt yet or dont have enough knowledge of, those areas need more focus on my part to be able to enter the job market.
+
+This research helped me realise where I need to improve and how I can develop myself before starting to go the professional way.
+
 
  
 
