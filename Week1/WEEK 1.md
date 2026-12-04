@@ -62,6 +62,9 @@ Some of the attacks can have consequences to the regular everyday person, like t
 
 The SolarWinds and MOVEit attacks also show how important it is to look at the third party software and evaluate them, as the attacks can come down from any source connected to the infrastructure.
 
+### References:
+- Goldsmiths, University of London - Networks and Systems Security, Week 01 Workshop: Foundation of Computer Security
+
 
 ## 2- Career Research 
 
