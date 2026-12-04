@@ -118,7 +118,7 @@ To address the issues, I aim to focus on coding, practising them and also have b
 
 ## References:
 - Goldsmiths, University of London - Networks and Systems Security, Week 2 Workshop: Foundation of Network Security
-- Cryptography Library Documentation
-- Python Socket Programming
+- https://cryptography.io/en/latest/
+- https://realpython.com/python-sockets/
 
 
