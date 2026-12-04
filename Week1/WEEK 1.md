@@ -1,4 +1,4 @@
-#WEEK 01 - Foundations of Computer Science
+#WEEK 01 - Foundations of Computer Security
 
 ## 1- 
 
@@ -6,7 +6,7 @@
 
 Primary Violation: Confidentiality
 
-Because the date breach gave data of the customers from Equifax to the hacker, which they can sell. It can also be Integrity as they can modify the data and sell it or modify it and leave it without anything noticing.
+Because the data breach gave data of the customers from Equifax to the hacker, which they can sell. It can also be Integrity as they can modify the data and sell it or modify it and leave it without anything noticing.
 
 Secondary impacts: Integrity could have been possible because we do not know if the attackers changed anything.
 
@@ -150,7 +150,7 @@ The SolarWinds and MOVEit attacks also show how important it is to look at the t
 | Modern frameworks | Developing | FastAPI and web development experience | Learn React |
 | Software testing and debugging | Developing | University projects and security testing | Learn advanced automated unit and integration tests |
 | Databases | Developing | SQL and database coursework | Improve database design |
-| CI/CD and DevOps | No | Some practice | Learn GitHub Actions and Docker |
+| CI/CD and DevOps | No | Some practice but not enough | Learn GitHub Actions and Docker |
 | Software development lifecycle | Developing | University and personal projects | Practise structured development and deployment |
 | Secure software development | Developing | Networks and Systems Security coursework | Apply security principles to backend applications |
 | Scalable system design | Developing | UniteU application development | Study distributed systems and scalability |
@@ -173,7 +173,7 @@ DevOps and automated testing, learning Docker, GitHub Actions and automated test
 
 Looking at different jobs and my skills let me know that if I improve more and practise, and actually be motivated to do some of my own projects, this can lead me to having the requirements to get a graduate software jobs.
 
-However, I have to improve on various aspects and there are things that I have learnt yet or dont have enough knowledge of, those areas need more focus on my part to be able to enter the job market.
+However, I have to improve on various aspects and there are things that I have not learnt yet or dont have enough knowledge of, those areas need more focus on my part to be able to enter the job market.
 
 This research helped me realise where I need to improve and how I can develop myself before starting to go the professional way.
 
