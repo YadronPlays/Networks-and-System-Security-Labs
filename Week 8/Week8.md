@@ -17,6 +17,7 @@ A total of 26,852 strings were extracted, including DLL names, Microsoft URls, c
 I used the pefile library to analyse the structure of the executable
 
 | Property | Result |
+| :--- | :--- |
 | File size | 4,260,144 bytes |
 | Entry point (RVA) | 0xaaa30 |
 | Image base | 0x400000 |
