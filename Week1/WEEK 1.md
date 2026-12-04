@@ -169,7 +169,7 @@ Data Structures and Algorithms, practise coding challenges regularly to improve 
 
 DevOps and automated testing, learning Docker, GitHub Actions and automated testing to get more experience in a professional workflow.
 
-### Reflection on Activity 2
+### Reflection on Activity 2
 
 Looking at different jobs and my skills let me know that if I improve more and practise, and actually be motivated to do some of my own projects, this can lead me to having the requirements to get a graduate software jobs.
 
