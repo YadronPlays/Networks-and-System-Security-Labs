@@ -48,12 +48,29 @@ SmolLM2 showed a better prompt injection resistance and factual revelances, but 
 
 ## 7. Defensive Strategies
 
-| Validate inputs and separate untrusted content from system instructions |
-| Check responses for confidential information and inaccuracies |
-| Restrict excessive automated queries to reduce extraction attempts |
-| Require authentication |
-| Record suspicious interactions and repeated security violations |
-| Investigate information leakage and contain the affected services |
-| Maintain security policiee, compliance requirements and regular testing |
-| Download models from trusted sources and verify them |
-| Validate training datasets, protect data and verify the modifications
+- Validate inputs and separate untrusted content from system instructions 
+- Check responses for confidential information and inaccuracies 
+- Restrict excessive automated queries to reduce extraction attempts 
+- Require authentication 
+- Record suspicious interactions and repeated security violations 
+- Investigate information leakage and contain the affected services 
+- Maintain security policiee, compliance requirements and regular testing 
+- Download models from trusted sources and verify them 
+- Validate training datasets, protect data and verify the modifications
+
+## Reflection
+
+This week's lab helped me understand the security risks with deploying generative AI systems
+
+The most interesting part was fining that both of the models failed to maintain confidentiality under different conditions, which shows that the system instructions alone isnt enough for a security mechanism.
+
+I also found that a model can provide a consistent responses while still generating wrong information.
+
+A secure AI system needs multiple layers of protection.
+
+## References:
+
+-  Goldsmiths, University of London -  Networks and Systems Security, Week 9 Gen AI Security
+-  https://github.com/ollama/ollama
+-  https://ollama.com/library/smollm2
+-  https://ollama.com/library/qwen2.5
